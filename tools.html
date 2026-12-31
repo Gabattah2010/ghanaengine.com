@@ -23,6 +23,109 @@
 <div class="band" aria-hidden="true"></div>
 <div class="top"><div class="wrap"><span>Accra to Atlanta</span><span>Mindset · Skills · Self-employment</span></div></div>
 <header class="mast"><a href="/" style="text-decoration:none;color:inherit"><h1>Ghana <span>Engine</span></h1></a><p>Ideas that move a nation</p></header>
+<nav class="nav" aria-label="Sections"><div class="wrap"><a href="/">Front page</a><a href="/ideas/nobody-is-coming-to-create-your-job.html">Lead story</a><a href="/opinion.html">Readers' Voice</a><a href="/tools.html" aria-current="page">Free tools</a><a href="/advertise.html">Advertise</a><a href="/#about">About</a></div></nav>
+<main class="wrap page">
+
+  <h2 class="sechead" style="margin-top:0">Free tools for builders</h2>
+  <p style="margin:0 0 20px;color:var(--muted)">These tools run on your own phone. Nothing you type is sent or saved anywhere.</p>
+
+  <div class="tool" id="t-plan">
+    <h2>90-Day Plan Maker</h2>
+    <p class="sub">Turn one goal into a simple plan.</p>
+    <label for="p-goal">My goal for the next 90 days</label>
+    <input id="p-goal" type="text" placeholder="Example: Get 10 paying customers for my tailoring">
+    <label for="p-problem">The problem I will solve</label>
+    <input id="p-problem" type="text" placeholder="Example: People need school uniforms mended fast">
+    <label for="p-who">The person I will serve</label>
+    <input id="p-who" type="text" placeholder="Example: Parents near my market">
+    <label for="p-first">The first thing I will do this week</label>
+    <input id="p-first" type="text" placeholder="Example: Tell ten people what I offer">
+    <p style="margin:14px 0 0"><button class="btn" type="button" id="p-make">Make my plan</button></p>
+    <label for="p-out">My plan</label>
+    <textarea id="p-out" readonly placeholder="Your plan appears here."></textarea>
+    <p style="margin:12px 0 0"><button class="btn alt" type="button" id="p-copy">Copy my plan</button> <span id="p-note" role="status" style="font:600 14px var(--ui);color:var(--green)"></span></p>
+  </div>
+
+  <div class="tool" id="t-price">
+    <h2>Price Calculator</h2>
+    <p class="sub">Find the lowest fair price for a job. Use any currency.</p>
+    <div class="row2">
+      <div><label for="c-mat">Materials and other costs</label><input id="c-mat" type="number" inputmode="decimal" min="0" placeholder="0"></div>
+      <div><label for="c-hrs">Hours the job takes</label><input id="c-hrs" type="number" inputmode="decimal" min="0" placeholder="0"></div>
+      <div><label for="c-rate">What one hour of my work is worth</label><input id="c-rate" type="number" inputmode="decimal" min="0" placeholder="0"></div>
+      <div><label for="c-pct">Profit I want, in percent</label><input id="c-pct" type="number" inputmode="decimal" min="0" placeholder="20"></div>
+    </div>
+    <div class="result" id="c-out" role="status">Fill in the boxes to see your price.</div>
+  </div>
+
+  <div class="tool" id="t-save">
+    <h2>Savings Habit Calculator</h2>
+    <p class="sub">See what a small weekly saving adds up to. This does not include interest.</p>
+    <div class="row2">
+      <div><label for="s-amt">Amount I can save each week</label><input id="s-amt" type="number" inputmode="decimal" min="0" placeholder="0"></div>
+      <div><label for="s-wks">For how many weeks</label><input id="s-wks" type="number" inputmode="numeric" min="0" placeholder="52"></div>
+    </div>
+    <div class="result" id="s-out" role="status">Fill in the boxes to see your total.</div>
+  </div>
+
+</main>
+<footer><div class="band" style="height:6px" aria-hidden="true"></div><div class="wrap"><span>&copy; 2026 Ghana Engine. All rights reserved. · <a href="mailto:editor@ghanaengine.com">editor@ghanaengine.com</a> · <a href="/advertise.html">Advertise</a> · <a href="/opinion.html">Readers' Voice</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></span><span style="color:var(--gold)">Fair. Firm. Forward.</span></div></footer>
+<script>
+(function(){function v(id){return document.getElementById(id).value.trim()}
+  function n(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?0:x}
+  document.getElementById('p-make').addEventListener('click',function(){
+    var g=v('p-goal'),pr=v('p-problem'),w=v('p-who'),f=v('p-first');
+    if(!g||!pr||!w||!f){document.getElementById('p-out').value='Please fill in all four boxes.';return}
+    var s='MY 90-DAY PLAN\n\nGoal: '+g+'\nProblem I will solve: '+pr+'\nPerson I will serve: '+w+'\n\nWEEK 1: '+f+'.\nWEEKS 2-4: Do the work for my first customers. Keep my promises and arrive on time. Ask each customer for honest feedback.\nWEEKS 5-8: Fix what customers did not like. Ask happy customers to recommend one person. Write down my costs and my price.\nWEEKS 9-12: Do more of what works. Save a little from every job. Set the goal for the next 90 days.\n\nEVERY SUNDAY: Check my progress. What worked? What will I change?\n\nI tell one friend about this plan so someone can ask how I am getting on.';
+    document.getElementById('p-out').value=s;
+  });
+  document.getElementById('p-copy').addEventListener('click',function(){
+    var o=document.getElementById('p-out'),note=document.getElementById('p-note');
+    try{navigator.clipboard.writeText(o.value).then(function(){note.textContent='Copied.'},function(){o.select();note.textContent='Select and copy the text.'})}catch(e){o.select();note.textContent='Select and copy the text.'}
+  });
+  function price(){
+    var cost=n('c-mat')+n('c-hrs')*n('c-rate');
+    var out=document.getElementById('c-out');
+    if(cost<=0){out.textContent='Fill in the boxes to see your price.';return}
+    var p=cost*(1+n('c-pct')/100);
+    out.innerHTML='Your total cost is '+cost.toFixed(2)+'.<br>Your lowest fair price is <b>'+p.toFixed(2)+'</b>';
+  }
+  ['c-mat','c-hrs','c-rate','c-pct'].forEach(function(id){document.getElementById(id).addEventListener('input',price)});
+  function save(){
+    var out=document.getElementById('s-out'),t=n('s-amt')*n('s-wks');
+    if(t<=0){out.textContent='Fill in the boxes to see your total.';return}
+    out.innerHTML='In '+n('s-wks')+' weeks you will have saved <b>'+t.toFixed(2)+'</b>';
+  }
+  ['s-amt','s-wks'].forEach(function(id){document.getElementById(id).addEventListener('input',save)});
+})();
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Tools for Builders | Ghana Engine</title>
+<meta name="description" content="Free 90-day plan maker, price calculator and savings calculator for small business owners. Runs on your phone and saves nothing.">
+<meta name="theme-color" content="#16120E">
+<link rel="canonical" href="https://ghanaengine.com/tools.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ghana Engine">
+<meta property="og:title" content="Free Tools for Builders">
+<meta property="og:description" content="Free 90-day plan maker, price calculator and savings calculator for small business owners. Runs on your phone and saves nothing.">
+<meta property="og:url" content="https://ghanaengine.com/tools.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23006B3F'/%3E%3Cpolygon points='50,12 60,40 90,40 66,58 75,88 50,70 25,88 34,58 10,40 40,40' fill='%23FCD116'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Public+Sans:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<div class="top"><div class="wrap"><span>Accra to Atlanta</span><span>Mindset · Skills · Self-employment</span></div></div>
+<header class="mast"><a href="/" style="text-decoration:none;color:inherit"><h1>Ghana <span>Engine</span></h1></a><p>Ideas that move a nation</p></header>
 <nav class="nav" aria-label="Sections"><div class="wrap"><a href="/">Front page</a><a href="/ideas/nobody-is-coming-to-create-your-job.html">Lead story</a><a href="/tools.html" aria-current="page">Free tools</a><a href="/#about">About</a></div></nav>
 <main class="wrap page">
 
