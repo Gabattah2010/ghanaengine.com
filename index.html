@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghana Engine</title>
+<meta name="description" content="Ghana Engine is an online opinion paper about mindset, skills and self-employment for Ghanaians. Ideas that move a nation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Public+Sans:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F4EE;
+  --ink:#16120E;
+  --red:#CE1126;
+  --gold:#FCD116;
+  --green:#006B3F;
+  --muted:#5B564E;
+  --display:"Alfa Slab One","Rockwell",Georgia,serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --ui:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.65}
+h1,h2,h3{text-wrap:balance}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.band{height:14px;background:
+  repeating-linear-gradient(90deg,var(--red) 0 36px,var(--gold) 36px 60px,var(--green) 60px 96px,var(--ink) 96px 108px)}
+.band.thin{height:6px}
+.top{background:var(--ink);color:var(--paper);font:600 12px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.mast{padding:26px 0 14px;text-align:center}
+.mast .star{width:44px;height:44px;display:block;margin:0 auto 6px}
+.mast h1{margin:0;font:400 clamp(44px,9vw,92px)/.95 var(--display);letter-spacing:-.01em}
+.mast h1 span{color:var(--red)}
+.mast p{margin:10px 0 0;font:600 13px/1.4 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.nav{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink)}
+.nav .wrap{display:flex;gap:6px 22px;flex-wrap:wrap;justify-content:center;padding-top:10px;padding-bottom:10px}
+.nav a{font:800 13px/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:6px 2px;border-bottom:3px solid transparent}
+.nav a:hover,.nav a[aria-current]{border-bottom-color:var(--red)}
+</style>
+
+<div class="band" aria-hidden="true"></div>
+<div class="top"><div class="wrap"><span>Accra to Atlanta</span><span>Mindset · Skills · Self-employment</span></div></div>
+
+<header class="mast">
+  <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,6 61,38 95,38 67,58 78,92 50,71 22,92 33,58 5,38 39,38" fill="#16120E"/></svg>
+  <h1>Ghana <span>Engine</span></h1>
+  <p>Ideas that move a nation</p>
+</header>
+<nav class="nav" aria-label="Sections"><div class="wrap">
+  <a href="#home" id="nav-home">Front page</a>
+  <a href="#article-1">Lead article</a>
+  <a href="#next-up">Coming next</a>
+  <a href="#about">About</a>
+</div></nav>
+
+<main id="home-view">
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px;padding:36px 0 20px}
+@media (max-width:820px){.lead{grid-template-columns:1fr;gap:28px}}
+.kicker{display:inline-block;background:var(--red);color:#fff;font:800 12px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;margin-bottom:14px}
+.lead h2{margin:0 0 14px;font:400 clamp(34px,5.4vw,60px)/1.03 var(--display)}
+.lead h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--gold) 62%)}
+.byline{font:600 13px/1.4 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+.dek{font-size:20px;margin:0 0 20px}
+.btn{display:inline-block;background:var(--green);color:#fff;font:800 14px/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:15px 22px;border:0;cursor:pointer}
+.btn:hover{background:var(--ink)}
+.rail{border-left:3px solid var(--ink);padding-left:24px}
+@media (max-width:820px){.rail{border-left:0;border-top:3px solid var(--ink);padding:22px 0 0}}
+.rail h3{margin:0 0 14px;font:800 13px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.rail ol{margin:0;padding:0;list-style:none}
+.rail li{padding:14px 0;border-top:1px solid #cfcabd}
+.rail li:first-child{border-top:0;padding-top:0}
+.rail strong{display:block;font:600 19px/1.25 var(--body)}
+.rail small{font:600 12px/1.4 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pull{margin:30px 0 10px;padding:26px 28px;background:var(--ink);color:var(--paper);font:400 clamp(22px,3.2vw,32px)/1.25 var(--display)}
+.pull span{color:var(--gold)}
+.sec{padding:26px 0 8px}
+.sec h2{margin:0 0 16px;font:800 13px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;border-bottom:3px solid var(--ink);padding-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:820px){.cards{grid-template-columns:1fr}}
+.card{border-top:6px solid var(--green);background:#fff;padding:18px 18px 20px}
+.card:nth-child(2){border-top-color:var(--gold)}
+.card:nth-child(3){border-top-color:var(--red)}
+.card h3{margin:0 0 8px;font:600 21px/1.25 var(--body)}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.tag{display:inline-block;font:800 11px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--muted);padding:5px 7px;margin-bottom:10px}
+</style>
+<div class="wrap">
+  <section class="lead" aria-labelledby="lead-title">
+    <article>
+      <span class="kicker">Lead article</span>
+      <h2 id="lead-title">Nobody is coming to create your job. You are the <em>engine.</em></h2>
+      <p class="byline">By Gabriel Ofori-Attah · Mindset and self-employment</p>
+      <p class="dek">Many trained teachers, nurses, police officers and civil servants have waited three, four, five years for a call that has not come. This article speaks to them directly, and to anyone ready to start building in 2027.</p>
+      <a class="btn" href="#article-1">Read the full article</a>
+    </article>
+    <aside class="rail" id="next-up" aria-labelledby="next-title">
+      <h3 id="next-title">Coming next</h3>
+      <ol>
+        <li><strong>Learn in the language you dream in</strong><small>Mother tongues and children · Coming soon</small></li>
+        <li><strong>Safe online: a guide for Ghanaian families and small shops</strong><small>Digital safety · Coming soon</small></li>
+        <li><strong>The diaspora can give more than money</strong><small>Skills, mentoring, books · Coming soon</small></li>
+        <li><strong>What a young Ghanaian can build with only a phone</strong><small>Self-employment · Coming soon</small></li>
+      </ol>
+    </aside>
+  </section>
+
+  <p class="pull">Every country is built twice. First in the mind, <span>then in the street.</span></p>
+
+  <section class="sec" aria-labelledby="stands-title">
+    <h2 id="stands-title">What this paper stands for</h2>
+    <div class="cards">
+      <div class="card"><span class="tag">Fair</span><h3>No party, no favorites</h3><p>We praise good work and question poor work, whoever holds office, and we check our facts before we print them.</p></div>
+      <div class="card"><span class="tag">Firm</span><h3>Honest about hard things</h3><p>Hard truths are told with respect. The goal is a better tomorrow, never a louder argument.</p></div>
+      <div class="card"><span class="tag">Forward</span><h3>Ideas you can use this week</h3><p>Every piece ends with something a reader can start doing: a skill, a plan, a first customer.</p></div>
+    </div>
+  </section>
+</div>
+</main>
+
+<main id="article-view" hidden>
+<style>
+.art{max-width:720px;margin:0 auto;padding:36px 20px 20px}
+.art .back{font:800 13px/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--green)}
+.art h1{margin:18px 0 10px;font:400 clamp(34px,6vw,58px)/1.05 var(--display)}
+.art h3{margin:34px 0 6px;font:800 14px/1.3 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.art p{margin:0 0 18px}
+.art .drop::first-letter{font:400 4.2em/.8 var(--display);float:left;padding:6px 10px 0 0;color:var(--green)}
+.art blockquote{margin:30px 0;padding:6px 0 6px 22px;border-left:6px solid var(--gold);font:600 24px/1.35 var(--body)}
+.art .end{border-top:3px solid var(--ink);padding-top:16px;margin-top:34px;font-size:16px;color:var(--muted)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 0}
+.btn.alt{background:var(--paper);color:var(--ink);border:2px solid var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--paper)}
+</style>
+<article class="art">
+  <a class="back" href="#home">&larr; Back to the front page</a>
+  <h1>Nobody Is Coming to Create Your Job. You Are the Engine.</h1>
+  <p class="byline">By Gabriel Ofori-Attah</p>
+
+  <p class="drop">Every country is built twice. First in the mind, then in the street. Before the roads, the factories and the schools, there is an attitude: <em>what can I do with what I have?</em> When that attitude is right, a nation moves. When it is wrong, even the best plans stand still. A nation runs on its people the way a machine runs on its engine, and every engine starts with a spark.</p>
+  <p>I am Ghanaian. I have lived abroad for fifteen years, and I have never stopped carrying Ghana with me. I love my country too much to flatter it. So let me say something firmly, and with respect.</p>
+  <p>Many of our young people are waiting. They are waiting for a government job, for a minister to act, for someone to open a door. Waiting is understandable. Education is a promise, and it hurts when the promise seems to take too long. But waiting is not a plan. No government in any country can employ everybody. Governments can help by building roads, power, schools and fair rules. But the first step is always taken by a person.</p>
+
+  <h3>The waiting room</h3>
+  <p>I want to speak directly to the graduate who trained to be a teacher, a nurse, a police officer or a civil servant, and who has been waiting three, four, five years. You did everything you were told. You studied, you passed, you collected the certificate, you submitted the forms. And still the call has not come. I do not say your pain is small. I say your story is not finished.</p>
+
+  <h3>The bell that may never ring</h3>
+  <p>Many of us were raised to believe the path is fixed: school, certificate, government post. It was a good path, and it served a generation well. But however good a government is, the number of posts it can fund is limited. That is arithmetic, not an insult to anyone. Every year spent waiting for the bell, the certificate gets older and the dream does not come closer. The time is far spent. If the door opens, welcome it. But do not stand outside it with empty hands.</p>
+
+  <h3>Your certificate is capital, not only a ticket</h3>
+  <p>A certificate is not just a ticket to a government payroll. It is proof that you can learn, and it carries knowledge that people around you need. A trained teacher can run after-school lessons, holiday classes, exam preparation, reading clubs or online tutoring. A nurse or health worker can offer health education and first-aid training for schools and businesses, or support for families caring for the elderly, always within the licensing rules of the profession. Someone trained in security or policing can teach safety awareness to families and small businesses, where the law allows. A trained administrator can offer bookkeeping, document preparation and office-skills training. In each case, you are not abandoning your profession. You are putting it to work today, instead of waiting for permission.</p>
+
+  <h3>Why it feels so hard</h3>
+  <p>Leaving the comfort of a plan feels like failure. Your family expects a job title. Neighbors ask questions. The fear is real, and I will not pretend otherwise. But courage is not the absence of fear. It is starting while you are still afraid. And you do not have to choose one or the other. Keep your application alive, and begin building your own work at the same time. If the call comes, you will arrive stronger. If it does not, you will already be standing on your own feet.</p>
+
+  <blockquote>Nobody is coming to create your job. You are the engine.</blockquote>
+
+  <h3>Look at what is already in your hand</h3>
+  <p>A phone. A skill someone taught you. A language. A little land. Two good hands. A neighbor with a problem. Every problem around you is a business waiting for someone who is willing to solve it.</p>
+
+  <h3>Start small, start now</h3>
+  <p>You do not need a big office or a loan to begin. You need one problem, one customer and one honest day of work. Fix phones. Sew. Cook. Teach lessons after school. Repair, deliver, design, write, plant, sell. Do it well, and tell the truth to your customers. One happy customer becomes ten.</p>
+
+  <h3>Learn one new skill every season</h3>
+  <p>The person who keeps learning is never really unemployed. Free lessons, videos and books are closer than ever before.</p>
+
+  <h3>Be honest and be on time</h3>
+  <p>In every market in the world, trust is the most valuable thing you can own. A reputation for keeping your word will do more for you than a certificate on the wall.</p>
+
+  <h3>Work together</h3>
+  <p>Two young people who trust each other can do what neither can do alone. Share a stall, share a tool, share what you know.</p>
+
+  <h3>2027 is the year to prepare</h3>
+  <p>A new year invites us to ask what kind of person we want to be by its end. As 2027 opens, the government will be entering the third year of its four-year term. Governments come and go, as they should. Your skills, your habits and your attitude stay with you, whoever holds office. So use this season to get ready.</p>
+
+  <h3>Sharpen one skill</h3>
+  <p>Choose a skill that people already pay for and practice it every day until you are good, then better. Tailoring, coding, farming, photography, cooking, teaching, repairing, accounting, writing. A skill is the one thing nobody can take from you.</p>
+
+  <h3>Sharpen your attitude</h3>
+  <p>Replace &ldquo;somebody should help me&rdquo; with &ldquo;what can I start today?&rdquo; Replace &ldquo;I have no capital&rdquo; with &ldquo;what can I do with no capital?&rdquo; Replace &ldquo;it is too small&rdquo; with &ldquo;every big business was small once.&rdquo; Complaining feels like action, but it changes nothing. Action changes things.</p>
+
+  <h3>Make a 90-day plan</h3>
+  <p>Write down one goal for the first three months of 2027. Name the problem you will solve, the person you will serve and the first thing you will do this week. Tell a friend, so someone can ask how you are getting on. Check your progress every Sunday.</p>
+
+  <h3>Take care of your engine</h3>
+  <p>Look after your health, your time and the company you keep. An engine needs fuel and care. Spend your days with people who build.</p>
+
+  <p style="margin-top:30px">None of this means that leaders are free from responsibility. They must be held to account, fairly and firmly, whoever is in power. We will do that, without favoring any party, and with facts. But a nation is not only what its leaders do. It is what its people believe they are able to do.</p>
+  <p>So let me leave you with a question to carry through the new year: <em>what is one problem near me that I can start solving this week?</em></p>
+  <p>Nobody is coming to create your job. You are the engine. And that is good news, because it means the power was in your hands all along.</p>
+
+  <p class="end">Gabriel Ofori-Attah is an author and entrepreneur. He writes on mindset, self-employment and nation-building. More articles are coming in 2027 to help you build.</p>
+
+  <div class="tools">
+    <button class="btn" type="button" id="copy-link">Copy link to share</button>
+    <a class="btn alt" href="#home">Back to the front page</a>
+  </div>
+  <p id="copy-note" role="status" style="font:600 14px var(--ui);color:var(--green);min-height:1.4em"></p>
+</article>
+</main>
+
+<section id="about" class="wrap" style="padding-bottom:10px">
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:34px;padding:30px 0;border-top:3px solid var(--ink)}
+@media (max-width:820px){.about{grid-template-columns:1fr;gap:20px}}
+.about h2{margin:0 0 10px;font:400 30px/1.1 var(--display)}
+.about p{margin:0 0 14px}
+.write{background:var(--green);color:#fff;padding:22px 24px}
+.write h3{margin:0 0 8px;font:400 24px/1.15 var(--display);color:var(--gold)}
+.write p{margin:0;font-size:17px}
+</style>
+  <div class="about">
+    <div>
+      <h2>About Ghana Engine</h2>
+      <p>Ghana Engine is an opinion paper written for people who want to move forward: students, graduates, parents, small traders and anyone who believes a nation changes when its attitude changes.</p>
+      <p>It is edited by <strong>Gabriel Ofori-Attah</strong>, a Ghanaian author and entrepreneur living in Atlanta, Georgia.</p>
+    </div>
+    <div class="write">
+      <h3>Write for Ghana Engine</h3>
+      <p>Do you have a practical idea that can help a young Ghanaian start something? Guest articles will open soon. Check back for how to send yours.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+<style>
+footer{background:var(--ink);color:var(--paper);margin-top:30px}
+footer .wrap{padding-top:22px;padding-bottom:26px;font:600 13px/1.6 var(--ui);letter-spacing:.04em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer span:last-child{color:var(--gold)}
+</style>
+  <div class="band thin" aria-hidden="true"></div>
+  <div class="wrap"><span>&copy; 2026 Ghana Engine. All rights reserved.</span><span>Fair. Firm. Forward.</span></div>
+</footer>
+
+<script>
+(function(){
+  var home=document.getElementById('home-view'), art=document.getElementById('article-view');
+  function route(){
+    var h=location.hash.replace('#','');
+    var isArt = h==='article-1';
+    art.hidden=!isArt; home.hidden=isArt;
+    var n=document.getElementById('nav-home');
+    if(!isArt){n.setAttribute('aria-current','page')}else{n.removeAttribute('aria-current')}
+    if(isArt){window.scrollTo(0,0)}
+    else if(h==='next-up'||h==='about'){var el=document.getElementById(h); if(el){el.scrollIntoView()}}
+  }
+  window.addEventListener('hashchange',route); route();
+  var b=document.getElementById('copy-link'), note=document.getElementById('copy-note');
+  b.addEventListener('click',function(){
+    var url=location.href.split('#')[0]+'#article-1';
+    try{
+      navigator.clipboard.writeText(url).then(function(){note.textContent='Link copied.'},function(){note.textContent='Copy this address: '+url});
+    }catch(e){note.textContent='Copy this address: '+url}
+  });
+})();
+</script>
+</body>
+</html>
