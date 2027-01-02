@@ -1,0 +1,19 @@
+# Ghana Engine
+
+> Ghana Engine is a daily paper of practical ideas for Ghanaians: self-employment, skills, business mindset and free tools. Its promise is Fair. Firm. Forward. It is edited by Gabriel Ofori-Attah and publishes from Accra to Atlanta. It takes no political party's side.
+
+## Main pages
+
+- [Front page](https://ghanaengine.com/): the lead story and the latest stories
+- [Party Desk](https://ghanaengine.com/party-desk.html): constructive news from the NDC and the NPP with equal space, named sources and links, including stories on Ghanaians in the United States
+- [Opportunities](https://ghanaengine.com/opportunities.html): practical openings for Ghanaians
+- [Opinion](https://ghanaengine.com/opinion.html): readers' voice and opinion
+- [Free tools](https://ghanaengine.com/tools.html): free calculators and planners for self-employment
+- [Contribute](https://ghanaengine.com/contribute.html): how to send a story or idea
+- [Advertise](https://ghanaengine.com/advertise.html): advertising and sponsorship
+- [About](https://ghanaengine.com/about.html): who we are
+- [Sitemap](https://ghanaengine.com/sitemap.xml): every page on the site
+
+## Contact
+
+Editor: editor@ghanaengine.com | 404-717-7975
